@@ -130,8 +130,9 @@ const STextarea = styled.textarea<TextareaProps>`
     background: ${(props) => props.theme.textarea.disabled.background};
     cursor: not-allowed;
   }
-  ::placeholder {
+  &::placeholder {
     color: ${(props) => props.theme.textarea.placeholderColor};
+    opacity: 1;
   }
   &:hover {
     border-color: ${(props) => props.theme.textarea.hoverBorderColor};
