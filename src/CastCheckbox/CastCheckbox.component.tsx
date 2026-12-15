@@ -152,6 +152,10 @@ const Indicator = styled.div<Partial<CheckboxProps> & { hasChildren: boolean }>`
     border-color: ${(props: any) => props.theme.colors.primaryHover};
   }
 
+  ${Label}:hover ${Input}:not(:checked):not(:indeterminate) + & {
+    border-color: ${(props: any) => props.theme.checkbox.hoverBorderColor};
+  }
+
   &::after {
     content: '';
     position: absolute;
