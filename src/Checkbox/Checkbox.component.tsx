@@ -165,7 +165,7 @@ const SInput = styled.input<CheckboxProps>`
   }
 
   &:not(:checked) + label:hover:before {
-    border-color: ${(props) => props.theme.colors.primaryHover};
+    border-color: ${(props) => props.theme.checkbox.hoverBorderColor};
   }
 
   label:before {

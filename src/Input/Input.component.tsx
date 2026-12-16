@@ -138,8 +138,9 @@ const SInput = styled.input<InputProps>`
   margin-right: 0;
   background-color: transparent !important;
 
-  ::placeholder {
+  &::placeholder {
     color: ${(props) => props.theme.input.placeholderColor};
+    opacity: 1;
   }
 
   &:-webkit-autofill,

@@ -169,7 +169,7 @@ const SInput = styled.input<Partial<RadioButtonProps>>`
   }
 
   &:not(:checked) + label:hover:before {
-    border-color: ${(props) => props.theme.colors.primaryHover};
+    border-color: ${(props) => props.theme.radioButton.hoverBorderColor};
   }
 
   &:disabled:checked + label:before {
