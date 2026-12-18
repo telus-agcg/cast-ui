@@ -163,12 +163,12 @@ const SInput = styled.input<Partial<RadioButtonProps>>`
       props.theme.radioButton.selectedColor ??
       props.theme.radioButton.borderColor};
   }
-  &:checked + label:hover:before {
+  &:checked:not(:disabled) + label:hover:before {
     border-color: ${(props) => props.theme.colors.primaryHover};
     background-color: ${(props) => props.theme.colors.primaryHover};
   }
 
-  &:not(:checked) + label:hover:before {
+  &:not(:checked):not(:disabled) + label:hover:before {
     border-color: ${(props) => props.theme.radioButton.hoverBorderColor};
   }
 
